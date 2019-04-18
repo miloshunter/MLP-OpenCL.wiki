@@ -2,7 +2,7 @@ Welcome to the **MLP-OpenCL** wiki!
 
 In this Wiki I am going to go through some of the theoretical knowledge needed for working on this project.
 
-# 1. Multi-Layer Perceptron
+# 1. [Multi-Layer Perceptron](https://github.com/miloshunter/MLP-OpenCL/wiki/Multi-Layer-Perceptron)
 ## 1.1 Theoretical basis
 ## 1.2 Implementation overview
 
