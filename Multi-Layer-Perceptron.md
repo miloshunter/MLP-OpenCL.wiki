@@ -8,11 +8,11 @@ Architecture of the network is following:
 
     input = 784    -    Input is gray-scale picture 28x28, which is flattened to 1x784 input vector
 
-    hidden1 = 512  -    Fully connected layer with 512 neurons and Relu activation function
+    hidden1 = 512  -    Fully connected layers with N neurons and Relu activation function
 
-    hidden2 = 256  -    Fully connected
+    hidden2 = 256
 
-    hidden3 = 128  -    Fully connected
+    hidden3 = 128
 
     n_output = 10    -    Fully connected with softmax activation function
 
