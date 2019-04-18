@@ -20,14 +20,24 @@ Architecture of the network is following:
 ![Network architecture](https://assets.digitalocean.com/articles/handwriting_tensorflow_python3/cnwitLM.png)
 
 Variables will be organized in following matter:
+
 weights = {
+
         'w1':  [n_input, n_hidden1]
+
         'w2':  [n_hidden1, n_hidden2]
+
         'w3':  [n_hidden2, n_hidden3]
+
         'out': [n_hidden3, n_output]  }
+
 biases = {
+
         'b1':  [n_hidden1]
+
         'b2':  [n_hidden2]
+
         'b3':  [n_hidden3]
+
         'out': [n_output]  }
 
