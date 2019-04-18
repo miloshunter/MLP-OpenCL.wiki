@@ -12,5 +12,13 @@ In this Wiki I am going to go through some of the theoretical knowledge needed f
 ## 2.3 Different libraries and methods for parallelization
 
 
+Refferences that i used while working on the project:
+
+1) Simple Tensorflow code for training the MLP for MNIST dataset in Tensorflow
+https://www.digitalocean.com/community/tutorials/how-to-build-a-neural-network-to-recognize-handwritten-digits-with-tensorflow
+
+2)
+
+
 
 
