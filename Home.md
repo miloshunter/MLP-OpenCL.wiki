@@ -6,7 +6,7 @@ In this Wiki I am going to go through some of the theoretical knowledge needed f
 ## 1.1 Theoretical basis
 ## 1.2 Implementation overview
 
-# 2. Multiprocessor systems
+# 2. [Multiprocessor systems](https://github.com/miloshunter/MLP-OpenCL/wiki/Multiprocessor-systems)
 ## 2.1 Types of multiprocessor systems
 ## 2.2 How to parallelize MLP
 ## 2.3 Different libraries and methods for parallelization
