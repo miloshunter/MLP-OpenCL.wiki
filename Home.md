@@ -1,0 +1,16 @@
+Welcome to the **MLP-OpenCL** wiki!
+
+In this Wiki I am going to go through some of the theoretical knowledge needed for working on this project.
+
+# 1. Multi-Layer Perceptron
+## 1.1 Theoretical basis
+## 1.2 Implementation overview
+
+# 2. Multiprocessor systems
+## 2.1 Types of multiprocessor systems
+## 2.2 How to parallelize MLP
+## 2.3 Different libraries and methods for parallelization
+
+
+
+
