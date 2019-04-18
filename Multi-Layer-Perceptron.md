@@ -29,7 +29,7 @@ weights = {
 
         'w3':  [n_hidden2, n_hidden3]
 
-        'out': [n_hidden3, n_output]  }
+        'wout': [n_hidden3, n_output]  }
 
 biases = {
 
@@ -39,5 +39,5 @@ biases = {
 
         'b3':  [n_hidden3]
 
-        'out': [n_output]  }
+        'bout': [n_output]  }
 
