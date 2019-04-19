@@ -10,6 +10,9 @@ n_layer3  128
 
 n_output  10
 
+## Tensorflow CPU implementation refference
+Tensorflow implementation gives average value of around: **240 microseconds** for 1 forward propagation
+
 ## Simple C implementation
 10 measured times are: 1778, 3460, 1849, 1882, 2284, 3353, 2872, 3114, 1765, 3061
 
