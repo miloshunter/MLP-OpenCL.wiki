@@ -58,27 +58,32 @@ Tensorflow implementation gives average value of around: **240 microseconds** fo
 Tensorflow implementation gives average value of around: **182 microseconds** for 1 forward propagation
 
 ## Simple C implementation
-10 measured times are: 1778, 3460, 1849, 1882, 2284, 3353, 2872, 3114, 1765, 3061
+10 measured times are: 23228, 21692, 22104, 21739, 22420, 22939, 25494, 25036, 25045, 24636
 
-That gives average value of around: **2541 microseconds** for 1 forward propagation
+That gives average value of around: **23433 microseconds** for 1 forward propagation
 
 ## Parallelization using OpenMP
 ### 2 threads
-10 measured times are: 1756, 2325, 1919, 1757, 2688, 1851, 1785, 1852, 1844, 1838
+10 measured times are: 13243, 13118, 13662, 13025, 13114, 13128, 13354, 12981, 15816, 12877
 
-That gives average value of around: **1961 microseconds** for 1 forward propagation
+That gives average value of around: **13431 microseconds** for 1 forward propagation
 ### 4 threads
-10 measured times are: 1611, 1559, 1532, 1015, 1135, 1483, 1506, 1079, 1028, 1073
+10 measured times are: 9519, 9602, 9541, 9970, 6604, 6596, 9031, 9165, 6812, 6645
 
-That gives average value of around: **1302 microseconds** for 1 forward propagation
+That gives average value of around: **8348 microseconds** for 1 forward propagation
 ### 6 threads
-10 measured times are: 1006, 1197, 910, 964, 1023, 832, 1205, 786, 962, 1055
+10 measured times are: 6440, 8153, 7787, 7788, 7808, 7761, 7731, 7441, 7737, 6041
 
-That gives average value of around: **994 microseconds** for 1 forward propagation
+That gives average value of around: **7468 microseconds** for 1 forward propagation
 ### 10 threads
-10 measured times are: 929, 1017, 981, 1007, 1071, 1348, 1066, 878, 1078, 942
+10 measured times are: 5642, 8412, 5520, 8668, 5501, 7579, 7436, 7136, 5232, 6145
 
-That gives average value of around: **1031 microseconds** for 1 forward propagation
+That gives average value of around: **6727 microseconds** for 1 forward propagation
+### 12 threads
+10 measured times are: 12485, 10528, 11325, 11930, 12065, 10228, 9878, 11010, 10985, 11180
+
+That gives average value of around: **11161 microseconds** for 1 forward propagation
+
 
 ![](https://github.com/miloshunter/MLP-OpenCL/blob/master/documentation/speedup_and_efficiency_OpenMP.png)
 
