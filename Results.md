@@ -28,9 +28,9 @@ That gives average value of around: **1961 microseconds** for 1 forward propagat
 
 That gives average value of around: **1302 microseconds** for 1 forward propagation
 ### 6 threads
-10 measured times are: 909, 807, 1067, 1104, 1198, 964, 1053, 1201, 874, 932
+10 measured times are: 1006, 1197, 910, 964, 1023, 832, 1205, 786, 962, 1055
 
-That gives average value of around: **1010 microseconds** for 1 forward propagation
+That gives average value of around: **994 microseconds** for 1 forward propagation
 ### 10 threads
 10 measured times are: 929, 1017, 981, 1007, 1071, 1348, 1066, 878, 1078, 942
 
