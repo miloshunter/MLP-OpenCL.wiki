@@ -20,7 +20,8 @@ Refferences that i used while working on the project:
 1) Simple Tensorflow code for training the MLP for MNIST dataset in Tensorflow
 https://www.digitalocean.com/community/tutorials/how-to-build-a-neural-network-to-recognize-handwritten-digits-with-tensorflow
 
-2)
+2) Nice tool for creating test images
+http://dot2pic.com/
 
 
 
