@@ -36,4 +36,6 @@ That gives average value of around: **994 microseconds** for 1 forward propagati
 
 That gives average value of around: **1031 microseconds** for 1 forward propagation
 
+![](https://github.com/miloshunter/MLP-OpenCL/blob/master/documentation/speedup_and_efficiency_OpenMP.png)
+
 
