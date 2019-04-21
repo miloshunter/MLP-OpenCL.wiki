@@ -74,7 +74,7 @@ __kernel void add_num(__global double *x,
     z[i] = x[i] + y[i];
 }
 ```
-### **NDRange execution*** ###
+### ***NDRange execution*** ###
 
 
 # 2. The Host API
