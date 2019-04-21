@@ -62,7 +62,7 @@ for (i = 0; i < N; i++){
 ```
 We have to add two numbers ***N*** times. So, we have to invoke Kernel for adding two numbers N times. That means that our Index Space is going to be 1 dimensional, and contain N different points.
 
-Kernel will be invoked N times, and each Kernel will add two numbers from array that correlate with their Unique ID. Simple Kernel would look like this:
+Kernel will be invoked N times, and each ***Work Item*** will add two numbers from array that correlate with their Unique ID. Simple Kernel would look like this:
 ```C
 __kernel void add_num(__global double *x,
                         __global double *y,
