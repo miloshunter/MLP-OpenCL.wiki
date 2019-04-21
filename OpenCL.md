@@ -143,7 +143,7 @@ For example double4 + double4 adds 4 numbers of double type. Vectors can be 2, 3
 
 Remember that the kernels are executed on Device, where we have few different memory options. To define address space one must prefix with: ***__private***, ***__global***, ***__local*** and ***__constant***.
 
-Pointers can only be assigned is they are in the same address space.
+Pointers can only be assigned if they are in the same address space.
 
 
 # 4. OpenCL GPU model
