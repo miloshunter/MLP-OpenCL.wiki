@@ -21,6 +21,7 @@ First, the underlying models will be covered: Device, Memory and Execution model
 ## 1.1 Device model - how the device looks like
 Defines how the inside of a device should look like. This is a specification, so manufacturer should realise their devices to be compliant with this specification.
 ![Device Model](https://github.com/miloshunter/MLP-OpenCL/blob/master/documentation/Device.png)
+
 In this image, we see that device consists of Global memory, Constant memory and lots of Compute Units.
 Global memory is the read-write memory that is mostly used. Constant memory is fast but small read-only memory that can be used for data that is not changing, but is used very often. For example lookup tables.
 All of the other memories are not persistent. That means that they are "scratch" memories used only temporarily for calculations. But everything should be copied to Global memory in order to be saved and then sent to Host.
