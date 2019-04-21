@@ -137,7 +137,7 @@ It is based on C99 standard, but with small changes and additions.
 
 One notable change is that it has built-in Vector data types.
 
-For example double_4_ + double_4_ adds 4 numbers of double type. Vectors can be 2, 3, 4, 8, and 16 long. All of the standard operations are element-wise.
+For example double4 + double4 adds 4 numbers of double type. Vectors can be 2, 3, 4, 8, and 16 long. All of the standard operations are element-wise.
 
 ***Address Space Qualifiers***
 
