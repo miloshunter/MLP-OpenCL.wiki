@@ -10,6 +10,7 @@ In this Wiki I am going to go through some of the theoretical knowledge needed f
 ## 2.1 Types of multiprocessor systems
 ## 2.2 How to parallelize MLP
 ## 2.3 Different libraries and methods for parallelization
+### 2.3.1 [OpenCL](https://github.com/miloshunter/MLP-OpenCL/wiki/OpenCL)
 
 # 3. [Methodology](https://github.com/miloshunter/MLP-OpenCL/wiki/Methodology)
 Here, the some sort of "diary" will be kept. 
