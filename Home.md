@@ -23,6 +23,12 @@ https://www.digitalocean.com/community/tutorials/how-to-build-a-neural-network-t
 2) Nice tool for creating test images
 http://dot2pic.com/
 
+3) OpenCL error codes
+https://streamhpc.com/blog/2013-04-28/opencl-error-codes/
+
+4) Youtube videos on OpenCL that helped a lot
+https://www.youtube.com/watch?v=8D6yhpiQVVI&list=PLhqBhHU0mKh9zeei8cdnEe4I5e6ZMNlqy
+
 
 
 
