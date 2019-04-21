@@ -97,7 +97,8 @@ NDRange deffinitions:
 
  - Work Dimension: the dimension of the index space
 
-***Work-Groups*** 
+***Work-Groups***
+
 Work-items are organized into work-groups. The work-items in a given work-group execute concurrently on the processing elements of a single compute unit. Compute Units local memory is shared by all PEs.
 
 Work-group size depends on physical implementation of a compute units and is Devise-specific.
