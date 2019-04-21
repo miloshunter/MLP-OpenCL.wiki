@@ -101,7 +101,7 @@ NDRange deffinitions:
 
 Work-items are organized into work-groups. The work-items in a given work-group execute concurrently on the processing elements of a single compute unit. Compute Units local memory is shared by all PEs.
 
-Work-group size depends on physical implementation of a compute units and is Devise-specific.
+Work-group size depends on physical implementation of a compute units and is Device-Specific.
 
 # 2. The Host API
 
