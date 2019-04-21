@@ -110,7 +110,7 @@ Overview of the most important Host API objects will be presented.
 ![Class Diagram](https://github.com/miloshunter/MLP-OpenCL/blob/master/documentation/OpenCLclassDiagram.jpg)
 
 ## 2.1 The Platform
- - Implementation of a OpenCL
+ - Implementation of OpenCL
 
  - Exposes devices to Host
 
