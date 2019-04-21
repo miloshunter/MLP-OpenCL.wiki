@@ -84,6 +84,9 @@ work-group execute concurrently on the processing elements of a single compute u
 ### ***NDRange execution*** ###
 ![NDRange](https://github.com/miloshunter/MLP-OpenCL/blob/master/documentation/ndrange.png)
 
+The index space supported in OpenCL is called an NDRange. An NDRange is an N-dimensional
+index space, where N is one, two or three.
+
 NDRange deffinitions:
 
  - Work-item: invocation of the kernel for a particular index
@@ -93,6 +96,11 @@ NDRange deffinitions:
  - Global Work Size: the number of work-items (per dimension)
 
  - Work Dimension: the dimension of the index space
+
+***Work-Groups*** 
+Work-items are organized into work-groups. The work-items in a given work-group execute concurrently on the processing elements of a single compute unit. Compute Units local memory is shared by all PEs.
+
+Work-group size depends on physical implementation of a compute units and is Devise-specific.
 
 # 2. The Host API
 
