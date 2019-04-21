@@ -4,7 +4,7 @@ My idea is to research how the OpenCL works from the high level of abstraction f
 
 In the next few chapters, the basics that I figured out will be written, as a simple documentation so I can reference it when needed.
 
-This is mostly based on the talk from Youtube videos in this playlist:
+This is mostly based on the OpenCL specification and the talk from Youtube videos in this playlist:
 https://www.youtube.com/watch?v=8D6yhpiQVVI&list=PLhqBhHU0mKh9zeei8cdnEe4I5e6ZMNlqy
 
 # 1. High-level overview
