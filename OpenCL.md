@@ -74,8 +74,25 @@ __kernel void add_num(__global double *x,
     z[i] = x[i] + y[i];
 }
 ```
-### ***NDRange execution*** ###
+Work-items are organized into ***work-groups***. The work-groups provide a more coarse-grained
+decomposition of the index space. Work-groups are assigned a unique work-group ID with the
+same dimensionality as the index space used for the work-items. Work-items are assigned a
+unique local ID within a work-group so that a single work-item can be uniquely identified by its
+global ID or by a combination of its local ID and work-group ID. The work-items in a given
+work-group execute concurrently on the processing elements of a single compute unit.
 
+### ***NDRange execution*** ###
+![NDRange](https://github.com/miloshunter/MLP-OpenCL/blob/master/documentation/ndrange.png)
+
+NDRange deffinitions:
+
+ - Work-item: invocation of the kernel for a particular index
+
+ - Global ID: Globally unique ID for work-item (from index space)
+
+ - Global Work Size: the number of work-items (per dimension)
+
+ - Work Dimension: the dimension of the index space
 
 # 2. The Host API
 
