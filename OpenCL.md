@@ -36,7 +36,27 @@ Processing element is the actual "worker" and all of the processing happens in i
 
 
 ## 1.2 Memory model - how the device and host see and transfer data
+The Host copies data to/from Global Memory of the device. The OpenCL C code that is run on device is responsible for copying data to Local/Private memories if needed.
+
+![memory model](https://github.com/miloshunter/MLP-OpenCL/blob/master/documentation/opencl_memory_model.png)
+
+
 ## 1.3 Execution model - how the work gets done on devices
+### **Kernel Functions**
+Kernels or kernel functions are the actual code (OpenCL C) that is run on Processing Elements. They are written in OpenCL C and Host compiles them before sending them to device.
+
+Kernels receive two inputs: 1) Ordinary argument list with pointers to data from Global memory 2) External execution parameters that control parallelism
+
+Role of the Host in Kernel Execution is following:
+ - Coordinates execution (does not participate)
+ - Provides arguments to the kernel
+ - Provides execution parameters to launch the Kernel
+ - Collects the data that has been processed
+
+When the kernel is submitted for execution by the host, and ***index space*** is defined. An instance of the kernel executes for each point in this index space.
+
+### **NDRange execution*** ###
+
 
 # 2. The Host API
 
