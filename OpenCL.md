@@ -14,7 +14,7 @@ In the High-level overview the big picture will be presented.
 
 The Host is the main "brain" of the application and the Devices are the "workers" that need to do computationally intensive operations.
 
-Host is using Host API to control the device. Device is running binary code that is compiled from OpenCL C (language based on C99 standard). 
+Host is using Host API to control the device. Device is running code that is compiled from OpenCL C (language based on C99 standard). 
 
 First, the underlying models will be covered: Device, Memory and Execution model. After that we will get brief overview of how to actually write some code.
 
