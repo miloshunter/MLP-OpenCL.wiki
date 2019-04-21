@@ -25,4 +25,6 @@ One must provide OpenMP information about variables, which are private, and whic
         }
     }
 ```
-
+# 4) OpenCL implementation
+## 4.1) Write documentation about OpenCL
+## 4.2) Implement MLP in OpenCL
