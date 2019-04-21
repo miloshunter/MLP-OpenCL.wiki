@@ -52,7 +52,7 @@ Role of the Host in Kernel Execution is following:
  - Provides execution parameters to launch the Kernel
  - Collects the data that has been processed
 
-When the kernel is submitted for execution by the host, and ***index space*** is defined. An instance of the kernel executes for ***each point*** in this index space. This kernel instance is called a ***work-item*** and it is identified by a unique ID. Each work-item executes the same code, but the specific path or data vary based on the ID of a work item.
+When the kernel is submitted for execution by the host, an ***index space*** is defined. An instance of the kernel executes for ***each point*** in this index space. This kernel instance is called a ***work-item*** and it is identified by a unique ID. Each work-item executes the same code, but the specific path or data vary based on the ID of a work item.
 
 One example is for simple for-loop that adds two arrays:
 ```C
