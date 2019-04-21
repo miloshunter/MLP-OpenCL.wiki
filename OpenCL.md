@@ -67,6 +67,8 @@ Kernel will be invoked N times, and each ***Work Item*** will add two numbers fr
 __kernel void add_num(__global double *x,
                         __global double *y,
                         __global double *z){
+
+    // Get Unique ID from first dimension
     int i = get_global_id(0);
     
     z[i] = x[i] + y[i];
