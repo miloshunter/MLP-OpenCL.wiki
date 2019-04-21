@@ -1,7 +1,44 @@
-# High-level overview
+OpenCL is a specification that enables programmers to write parallel code on all sorts of devices and platforms.
 
-# The Host API
+My idea is to research how the OpenCL works from the high level of abstraction first. And then get to know how it implements on my GPU.
 
-# OpenCL c
+In the next few chapters, the basics that I figured out will be written, as a simple documentation so I can reference it when needed.
 
-# OpenCL GPU model
+This is mostly based on the talk from Youtube videos in this playlist:
+https://www.youtube.com/watch?v=8D6yhpiQVVI&list=PLhqBhHU0mKh9zeei8cdnEe4I5e6ZMNlqy
+
+# 1. High-level overview
+In the High-level overview the big picture will be presented.
+
+![Overview](https://github.com/miloshunter/MLP-OpenCL/blob/master/documentation/Overview.png)
+
+The Host is the main "brain" of the application and the Devices are the "workers" that need to do computationally intensive operations.
+
+Host is using Host API to control the device. Device is running binary code that is written in OpenCL C (language based on C99 standard). 
+
+First, the underlying models will be covered: Device, Memory and Execution model. After that we will get brief overview of how to actually write some code.
+
+## 1.1 Device model - how the device looks like
+Defines how the inside of a device should look like. This is a specification, so manufacturer should realise their devices to be compliant with this specification.
+![Device Model](https://github.com/miloshunter/MLP-OpenCL/blob/master/documentation/Device.png)
+In this image, we see that device consists of Global memory, Constant memory and lots of Compute Units.
+Global memory is the read-write memory that is mostly used. Constant memory is fast but small read-only memory that can be used for data that is not changing, but is used very often. For example lookup tables.
+All of the other memories are not persistent. That means that they are "scratch" memories used only temporarily for calculations. But everything should be copied to Global memory in order to be saved and then sent to Host.
+
+Next, we will take a closer look into the compute units.
+![ComputeUnit](https://github.com/miloshunter/MLP-OpenCL/blob/master/documentation/ComputeUnit.png)
+
+Each compute unit consists of Local memory, Processing Elements with each having its own Private Memory.
+
+Local memory is visible by all of the Processing Elements within that Compute Unit.
+Processing element is the actual "worker" and all of the processing happens in it. Private memory is a small portion of memory, that is accessible only to one Processing element. It should keep temporary results used while calculating operation because it is fastest accessible memory.
+
+
+## 1.2 Memory model - how the device and host see and transfer data
+## 1.3 Execution model - how the work gets done on devices
+
+# 2. The Host API
+
+# 3. OpenCL C
+
+# 4. OpenCL GPU model
