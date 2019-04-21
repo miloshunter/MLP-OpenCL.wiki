@@ -53,7 +53,7 @@ Role of the Host in Kernel Execution is following:
  - Provides execution parameters to launch the Kernel
  - Collects the data that has been processed
 
-When the kernel is submitted for execution by the host, and ***index space*** is defined. An instance of the kernel executes for each point in this index space.
+When the kernel is submitted for execution by the host, and ***index space*** is defined. An instance of the kernel executes for ***each point*** in this index space.
 
 ### **NDRange execution*** ###
 
