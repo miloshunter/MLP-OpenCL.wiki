@@ -12,18 +12,18 @@ Just by adding following "pragma" before nested for loop for calculating fully-c
 One must provide OpenMP information about variables, which are private, and which are global to all generated threads. Also for OpenMP scheduler, user can change how the threads are generated and job is distributed. In this case, we have static distribution that works best, because nothing changes during calculations.
 
 ```C
- #pragma omp parallel private(i,j) shared(Y, X, out_matrix, input_matrix, weights, biases)
+#pragma omp parallel private(i,j) shared(Y, X, out_matrix, input_matrix, weights, biases)
+{
+    #pragma omp for schedule(static)
+    for(i = 0; i < Y; i++)
     {
-        #pragma omp for schedule(static)
-        for(i = 0; i < Y; i++)
+        for(j = 0; j < X; j++)
         {
-            for(j = 0; j < X; j++)
-            {
-                out_matrix[i] += input_matrix[j]* (*((weights+i*X) + j));
-            }
-            out_matrix[i] += biases[i];
+            out_matrix[i] += input_matrix[j]* (*((weights+i*X) + j));
         }
+        out_matrix[i] += biases[i];
     }
+}
 ```
 # 4) OpenCL implementation
 ## 4.1) Write documentation about OpenCL
