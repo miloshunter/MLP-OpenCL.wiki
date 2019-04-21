@@ -110,7 +110,40 @@ Overview of the most important Host API objects will be presented.
 ![Class Diagram](https://github.com/miloshunter/MLP-OpenCL/blob/master/documentation/OpenCLclassDiagram.jpg)
 
 ## 2.1 The Platform
+ - Searches for implementations of a OpenCL
+
+ - Exposes devices to Host
+
+ - Used to discover and analyse available devices (the platform version, the version of a device, the version of the OpenCL C language supported on a device)
+
+## 2.2 The Context
+ - Context is created for a particular platform
+
+ - The context is a container. It includes a set of devices, the memory accessible to those devices, the corresponding memory properties and one or more command-queues used to schedule execution of a kernel(s) or operations on memory objects
+
+## 2.3 The Program object
+ - The Programs are essentially the collections of kernels
+
+ - Kernels are either compiled in Host OpenCL application, or loaded as binary
+
+ - Programs are device specific
+
+
+Host commands can be dependent on other commands. There is a possibility to put command in a queue that waits for another command to finish. In this way, we can make dependencies.
 
 # 3. OpenCL C
+OpenCL C language is used to create kernels that are executed on OpenCL compatible devices.
+It is based on C99 standard, but with small changes and additions.
+
+One notable change is that it has built-in Vector data types.
+
+For example double_4_ + double_4_ adds 4 numbers of double type. Vectors can be 2, 3, 4, 8, and 16 long. All of the standard operations are element-wise.
+
+***Address Space Qualifiers***
+
+Remember that the kernels are executed on Device, where we have few different memory options. To define address space one must prefix with: ***__private***, ***__global***, ***__local*** and ***__constant***.
+
+Pointers can only be assigned is they are in the same address space.
+
 
 # 4. OpenCL GPU model
