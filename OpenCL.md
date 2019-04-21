@@ -104,6 +104,12 @@ Work-items are organized into work-groups. The work-items in a given work-group 
 Work-group size depends on physical implementation of a compute units and is Device-Specific.
 
 # 2. The Host API
+The Host API handles the behaviour of devices. It prepares calculations, starts them, collects results...
+
+Overview of the most important Host API objects will be presented.
+![Class Diagram](https://github.com/miloshunter/MLP-OpenCL/blob/master/documentation/OpenCLclassDiagram.jpg)
+
+## 2.1 The Platform
 
 # 3. OpenCL C
 
