@@ -27,7 +27,7 @@ https://www.digitalocean.com/community/tutorials/how-to-build-a-neural-network-t
 http://dot2pic.com/
 
 3) OpenCL error codes
-https://streamhpc.com/blog/2013-04-28/opencl-error-codes/
+https://gist.github.com/bmount/4a7144ce801e5569a0b6
 
 4) Youtube videos on OpenCL that helped a lot
 https://www.youtube.com/watch?v=8D6yhpiQVVI&list=PLhqBhHU0mKh9zeei8cdnEe4I5e6ZMNlqy
