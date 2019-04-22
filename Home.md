@@ -32,6 +32,9 @@ https://gist.github.com/bmount/4a7144ce801e5569a0b6
 4) Youtube videos on OpenCL that helped a lot
 https://www.youtube.com/watch?v=8D6yhpiQVVI&list=PLhqBhHU0mKh9zeei8cdnEe4I5e6ZMNlqy
 
+5) Nvidia guide
+https://www.cs.cmu.edu/afs/cs/academic/class/15668-s11/www/cuda-doc/OpenCL_Best_Practices_Guide.pdf
+
 
 
 
