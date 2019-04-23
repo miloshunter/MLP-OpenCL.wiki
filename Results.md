@@ -87,5 +87,16 @@ That gives average value of around: **11161 microseconds** for 1 forward propaga
 
 ![](https://github.com/miloshunter/MLP-OpenCL/blob/master/documentation/speedup_and_efficiency_OpenMP_network2.png)
 
+# Network 3 [784, 4096, 2048, 2048, 10]
 
+On a single core, it takes around **60k** microseconds.
+
+Using OpenMP and CPU best time is around **12k** microseconds. The graph shows speedup and efficiency:
+![](https://github.com/miloshunter/MLP-OpenCL/blob/master/documentation/speedup_and_efficiency_OpenMP_network3.png)
+
+On a GPU, using OpenCL, one forward propagation takes around **7.5k** microseconds.
+
+That gives us speedup of around **8** using OpenCL and GPU. Best speedup that i could get from OpenMP and CPU implementation is around 5 (on 6C/12T CPU).
+
+Important note is that this is not optimized code. I'm just scratching the surface of multiprocessor system programming.
 
