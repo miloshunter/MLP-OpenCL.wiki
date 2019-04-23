@@ -21,7 +21,7 @@ Important note is that this is not optimized code. I'm just scratching the surfa
 
 
 --------------------------------------------------------------------------------
-#Other OpenMP tests...
+# Other OpenMP tests...
 
 # For network 1
 
