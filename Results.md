@@ -13,7 +13,7 @@ On a GPU, using OpenCL, one forward propagation takes around **7.5k** microsecon
 
 Thre GPU used for testing is Nvidia GTX 1060 6GB.
 
-That gives us speedup of around **8** using OpenCL and GPU. Best speedup that i could get from OpenMP and CPU implementation is around 5.
+That gives us speedup of around **8** using **OpenCL and GPU**. Best speedup that i could get from **OpenMP and CPU** implementation is around **5**.
 
 Important note is that this is not optimized code. I'm just scratching the surface of multiprocessor system programming.
 
