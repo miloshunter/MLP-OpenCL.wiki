@@ -21,3 +21,6 @@ One must provide OpenMP information about variables, which are private, and whic
     }
 }
 ```
+
+### 3.1 OpenCL
+In OpenCL, one must write both Kernel (that does calculations on GPU Processing Elements) and Host API that handles and memory flow and execution of Kernels.
