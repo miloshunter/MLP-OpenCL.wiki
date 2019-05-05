@@ -17,7 +17,18 @@ That gives us speedup of around **8** using **OpenCL and GPU**. Best speedup tha
 
 Important note is that this is not optimized code. I'm just scratching the surface of multiprocessor system programming.
 
+## GPU profiling 
+Calculating layer: 2
+Create buffer time = 2.000000 microseconds
+Copy data time = 136.000000 microseconds 
+Global work size: 4096 + 2048
+Layer calc time = 4364.000000 microseconds 
+Read time = 17.000000 microseconds 
+Add bias time = 6.000000 microseconds 
+Activation function time = 5.000000 microseconds
+Total layer time = 4638.000000 microseconds
 
+Here we can see that for network of this size, copying of data is negligible.
 
 
 --------------------------------------------------------------------------------
