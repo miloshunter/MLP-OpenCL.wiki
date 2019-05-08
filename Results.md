@@ -133,7 +133,7 @@ That gives average value of around: **11161 microseconds** for 1 forward propaga
 
 ## OpenCL implementation
 Around 1800 microseconds, which is faster than OpenMP as expected
-Speedup is around 7.6
+Speedup is around 13
 
 
 
