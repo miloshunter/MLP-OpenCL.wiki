@@ -1,4 +1,4 @@
-# Final. For network3 with layer size [784, 4096, 2048, 2048, 10]
+# Final. For network3 with _layer_ size [784, 4096, 2048, 2048, 10]
 
 On a single core, it takes around **60k** microseconds.
 
