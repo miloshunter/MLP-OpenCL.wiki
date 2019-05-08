@@ -26,16 +26,26 @@ Global work size: 4096 + 2048
         Writting input to GPU time = 18.000000 microseconds 
         Creating kernel time = 2.000000 microseconds 
         Setting kernel args time = 1.000000 microseconds 
+
 Prepare mul time = 40.000000 microseconds 
+
 Calculate mul time = 587.000000 microseconds 
+
 Prepare add time = 20.000000 microseconds 
+
 Calculate add time = 806.000000 microseconds 
+
 Read calculated time = 19.000000 microseconds 
+
 Add bias time = 5.000000 microseconds 
+
 Activation function time = 5.000000 microseconds
+
 Total layer time = 1507.000000 microseconds
 
 Here we can see that for network of this size, copying of data is negligible.
+
+But the adding could be improved...!!!!
 
 
 --------------------------------------------------------------------------------
