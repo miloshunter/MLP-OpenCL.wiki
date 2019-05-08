@@ -80,7 +80,7 @@ That gives average value of around: **1031 microseconds** for 1 forward propagat
 Time for GPU with OpenCL is around 2200 microseconds. Which is worse than OpenMP implementation and just barely better than simple C implementation.
 In order to find bottle-neck, profiling will be done.
 
-I was reading and rebuilding Kernel every time... So that is fixed. New timing is: 928 us...
+I was reading and rebuilding Kernel every time... So that is fixed. New timing is: 928 us... And speedup is around 2.7
 
 
 
