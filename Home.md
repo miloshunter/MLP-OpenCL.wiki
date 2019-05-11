@@ -35,6 +35,8 @@ https://www.youtube.com/watch?v=8D6yhpiQVVI&list=PLhqBhHU0mKh9zeei8cdnEe4I5e6ZMN
 5) Nvidia guide
 https://www.cs.cmu.edu/afs/cs/academic/class/15668-s11/www/cuda-doc/OpenCL_Best_Practices_Guide.pdf
 
+6) Makefile tutorial/guide
+https://opensource.com/article/18/8/what-how-makefile
 
 
 
